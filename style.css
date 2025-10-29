@@ -1,0 +1,136 @@
+/* Cooper Jester 10/26/25 */
+
+/* --- Base (Mobile First) --- */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff9e6;
+}
+
+header {
+  text-align: center;
+  padding: 1em;
+  background-color: #ffdd55;
+}
+
+.logo {
+  width: 150px;
+}
+
+nav {
+  margin-top: 0.5em;
+}
+
+nav a {
+  display: block;
+  padding: 0.5em;
+  color: #333;
+  text-decoration: none;
+  border-bottom: 1px solid #ccc;
+}
+
+main {
+  padding: 1em;
+}
+
+section {
+  margin-bottom: 2em;
+  border-top: 2px solid #333;
+  padding-top: 1em;
+}
+
+section img {
+  width: 100%;
+  height: 80%;
+}
+
+footer {
+  text-align: center;
+  background: #333;
+  color: white;
+  padding: 1em;
+}
+
+/* --- Breakpoint 1: Small tablets (≥576px) --- */
+@media (min-width: 576px) {
+  nav a {
+    display: inline-block;
+    margin: 0 0.5em;
+    border: none;
+  }
+
+  section {
+    background-color: #fff2cc;
+    padding: 1.5em;
+  }
+
+  section img {
+    width: 40%;
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+/* --- Breakpoint 2: Tablets (≥720px) --- */
+@media (min-width: 720px) {
+  header {
+    background-color: #ffd633;
+  }
+
+  nav {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+  }
+
+  section {
+    width: 80%;
+    margin: 2em auto;
+    border: 2px solid #999;
+    overflow: hidden;
+  }
+
+  section img {
+    float: left;
+    width: 40%;
+    margin-left: 1em;
+    display: block
+  }
+
+  section p {
+    width: 55%;
+  }
+}
+
+/* --- Breakpoint 3: Desktop (≥992px) --- */
+@media (min-width: 992px) {
+  body {
+    background-color: #fef6d8;
+  }
+
+  header, footer {
+    text-align: left;
+    padding: 1em 4em;
+  }
+
+  nav {
+    position: static;
+    text-align: right;
+  }
+
+  section {
+    overflow: hidden;
+  }
+
+  section img {
+    width: 35%;
+    display: block;
+    float: right;
+  }
+
+  section p {
+    width: 60%;
+    float: left;
+  }
+}
